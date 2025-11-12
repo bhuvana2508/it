@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vetri IT Systems</title>
+    <style>
+        /* Global Styles & Variables */
+:root {
+    --blue-primary: #0000FF; 
+    --blue-text: #2196F3; 
+    --white: #FFFFFF;
+    --dark-text: #333;
+    --light-gray: #f9f9f9;
+    --transition-speed: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:sans-serif;
+    line-height: 1.6;
+    color: var(--dark-text);
+}
+
+/* Transitions for smooth hover effects */
+a, button, .btn-primary, li {
+    transition: all var(--transition-speed) ease-in-out;
+}
+
+/* Utility Classes */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--blue-primary);
+    color: var(--white);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: xx-large;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid var(--blue-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--white);
+    color: var(--blue-primary);
+}
+
+h1 strong, h2 strong {
+    color: var(--blue-primary);
+    
+}
+h1,p{
+    font-size:xx-large;
+    
+}
+
+/* --- Navbar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: var(--white);
+    border-bottom: 1px solid #eee;
+    font-size: xx-large;
+}
+
+.navbar .logo img {
+    height: 100px; 
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar nav ul li {
+    margin: 0 15px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.navbar nav ul li a {
+    color: var(--dark-text);
+    text-decoration: none;
+}
+
+.navbar nav ul li a:hover {
+    color: var(--blue-primary);
+}
+
+.navbar .btn-primary {
+    background-color: var(--blue-primary);
+    color: var(--white);
+    padding: 8px 18px;
+    border: none;
+    
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    display: flex;
+    align-items: center;
+    padding: 80px;
+    margin-top: none;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+span{
+    color: #0000FF;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: flex;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    gap: 30px;
+}
+
+.stat-item strong {
+    display: block;
+    font-size: 1.8em;
+    color: var(--dark-text);
+    font-weight: 700;
+}
+.stat-item p {
+    color: #666;
+
+}
+
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Why Us Section --- */
+.why-us-section {
+    display: flex;
+    align-items: center;
+    padding: 80px 5%;
+    background-color: var(--white);
+    gap: 50px;
+}
+
+.why-us-image {
+    flex: 1;
+}
+
+.why-us-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%; 
+    margin-left: 150px;
+}
+
+.why-us-content {
+    flex: 1;
+    margin-right: 150px;
+}
+
+.why-us-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.why-us-content ul {
+    list-style: none;
+}
+
+.why-us-content ul li {
+    font-size: 2em;
+    padding: 15px ;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.why-us-content ul li i {
+    color: var(--blue-text);
+    font-size: 1.2em;
+    margin-right: 15px;
+    /* Simulate the small circular background using a pseudo-element if needed, or rely on icons */
+}
+
+/* --- Work Process Section --- */
+.process-section {
+    text-align: center;
+    padding: 80px 5%;
+    background-color: var(--light-gray);
+}
+
+.process-section h2 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: var(--blue-text);
+}
+
+
+
+.process-step {
+    width: 15%; 
+    text-align: center;
+    position: relative;
+}
+
+
+.process-step p {
+    font-size: 1.1em;
+    color: var(--blue-primary);
+    font-weight: bold;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: var(--blue-primary);
+    color: var(--white);
+    padding: 50px 5%;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr 1fr;
+    gap: 30px;
+}
+
+.footer-branding .logo-white img {
+    height: 60px; 
+    background-color: var(--white);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.footer-branding h3 {
+    font-size: 1.5em;
+    margin-top: 10px;
+}
+
+.footer-branding h3 strong {
+    color: var(--white);
+    font-weight: 700;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    font-size: xx-large;
+    color: var(--white);
+    text-decoration: none;
+    opacity: 0.9;
+    margin-right: 20px;
+}
+
+.footer-links ul li a:hover {
+    opacity: 1;
+    padding-left: 5px; 
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.footer-contact i {
+    margin-right: 10px;
+}
+
+.social-icons a {
+    color: var(--white);
+    font-size: 1.5em;
+    margin-right: 20px;
+}
+   .icon{
+    width: 3%;
+    height: 3%;
+    margin-right: 7px;
+   }  
+   .iconsmall{
+    width: 7%;
+    height: 7%;
+   }    
+   .iconinsta{
+    width: 10%;
+    height: 10%;
+   }       
+
+.social-icons a:hover {
+    color: #c0c0c0;
+    transform: scale(1.1);
+}
+.bold{
+    color: black;
+    
+}
+.women{
+    margin-right: 30px;
+}
+
+/* Media Queries for basic responsiveness */
+@media (max-width: 900px) {
+    .hero-section, .why-us-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-content, .why-us-content {
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    .navbar nav {
+        width: 100%;
+        margin-top: 15px;
+    }
+    .navbar nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .process-flow {
+        flex-wrap: wrap;
+    }
+    .process-step {
+        width: 45%;
+        margin-bottom: 30px;
+    }
+   
+}
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="image/VTSLOGO.webp" alt="Vetri IT Systems Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Web Development</a></li>
+                <li><a href="#services">Software Development</a></li>
+                <li><a href="#services">Digital Marketing</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="btn-primary">Enquiry</a>
+    </header>
+
+    <section id="about" class="hero-section">
+        <div class="hero-content">
+            <h1><span>Technology</span> is best when it brings people together.</h1>
+            <p>At <span>Vetri IT Systems,</span> we specialize in providing advanced technology solutions tailored to meet the unique needs of every business.</p>
+            <div class="stats">
+                <div class="stat-item"><strong>20+</strong><p>Projects</p></div>
+                <div class="stat-item"><strong>20+</strong><p>Clients</p></div>
+                <div class="stat-item"><strong>30+</strong><p>Technologies</p></div>
+            </div>
+            <a href="#" class="btn-primary get-started">Get Started</a>
+        </div>
+        <div class="hero-image">
+            <img src="image/two men with lap.webp" alt="Two men sitting and working on laptops">
+        </div>
+    </section>
+
+    <section id="why-us" class="why-us-section">
+        <div class="why-us-image">
+            <img src="image/women.webp" alt="Woman smiling while working on a laptop">
+        </div>
+        <div class="why-us-content">
+            <h2>Why We Are The <span>Best</span> From Others?</h2>
+            <ul>
+                <li><img src="image/calender.webp" class="women"> On Time Delivery</li>
+                <li><img src="image/quality.png" class="women"> Quality Services</li>
+                <li><img src="image/experties.png" class="women"> Expertise that Leads</li>
+                <li><img src="image/Affordable.png" class="women"> Affordable Price</li>
+                <li><img src="image/best.png" class="women"> Best Customer Support</li>
+                <li><img src="image/proven.png" class="women"> Proven Results and happy clients</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="process" class="process-section">
+        <h2 class="our">Our <span>Work Process</span></h2>
+        <p>Our innovative process combines cutting-edge technology with creative problem-solving, ensuring tailored solutions that drive efficiency and growth for our clients.</p>
+
+        <div class="process-flow">
+            <img src="image/road.webp">
+            <!-- <div class="process-step step-1"><span class="step-number">01</span><p>Requirement</p></div> -->
+            <!-- <div class="process-step step-2"><span class="step-number">02</span><p>Strategy</p></div> -->
+            <!-- <div class="process-step step-3"><span class="step-number">03</span><p>Design</p></div> -->
+            <!-- <div class="process-step step-4"><span class="step-number">04</span><p>Development</p></div> -->
+            <!-- <div class="process-step step-5"><span class="step-number">05</span><p>Testing</p></div> -->
+            <!-- <div class="process-step step-6"><span class="step-number">06</span><p>Launch</p></div> -->
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-branding">
+                <div class="logo-white">
+                    <img src="image/VTSLOGO.webp"> 
+                </div>
+                <h2>Vetri IT Systems</h2>
+            </div>
+            <div class="footer-links">
+                <h1 class="bold">Quick Links</h1>
+                <ul>
+                    <li class=""><a href="#about">About Us</a></li>
+                    <li><a href="#services">Web Development</a></li>
+                    <li><a href="#services">Software Development</a></li>
+                    <li><a href="#services">Digital Marketing</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h1 class="bold">Contact Details</h1>
+                <p class="details"><img src="image/phone.webp" class="icon"> 8438558627, 8438558527</p>
+                <p class="details"><img src="image/mail.webp" class="icon">business@vetriit.com</p>
+                <p class="details"><img src="image/location.webp" class="icon"> VTS & VIS, April's Complex, Shanthi Complex, Surandai.</p>
+            </div>
+            <div class="footer-social">
+                <h1 class="bold">Follow Us</h1>
+                <div class="social-icons">
+                    <a href="#"><img src="image/facebook.webp" class="iconsmall"></a>
+                    <a href="#"><img src="image/in.webp" class="iconsmall"></a>
+                    <a href="#"><img src="image/insta.webp" class="iconinsta"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
